@@ -84,6 +84,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/AkG-1055/leetcode-solutions/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/AkG-1055/leetcode-solutions/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AkG-1055/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AkG-1055/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
@@ -250,6 +251,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [3612-process-string-with-special-operations-i](https://github.com/AkG-1055/leetcode-solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/AkG-1055/leetcode-solutions/tree/master/3614-process-string-with-special-operations-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/AkG-1055/leetcode-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AkG-1055/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3931-check-adjacent-digit-differences](https://github.com/AkG-1055/leetcode-solutions/tree/master/3931-check-adjacent-digit-differences) |
 | [3941-password-strength](https://github.com/AkG-1055/leetcode-solutions/tree/master/3941-password-strength) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/AkG-1055/leetcode-solutions/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
