@@ -220,6 +220,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [0767-reorganize-string](https://github.com/AkG-1055/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/AkG-1055/leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/AkG-1055/leetcode-solutions/tree/master/0796-rotate-string) |
+| [0848-shifting-letters](https://github.com/AkG-1055/leetcode-solutions/tree/master/0848-shifting-letters) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/AkG-1055/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1108-defanging-an-ip-address](https://github.com/AkG-1055/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1143-longest-common-subsequence](https://github.com/AkG-1055/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
@@ -368,6 +369,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [0746-min-cost-climbing-stairs](https://github.com/AkG-1055/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/AkG-1055/leetcode-solutions/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0827-making-a-large-island](https://github.com/AkG-1055/leetcode-solutions/tree/master/0827-making-a-large-island) |
+| [0848-shifting-letters](https://github.com/AkG-1055/leetcode-solutions/tree/master/0848-shifting-letters) |
 | [0860-lemonade-change](https://github.com/AkG-1055/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/AkG-1055/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/AkG-1055/leetcode-solutions/tree/master/0871-minimum-number-of-refueling-stops) |
@@ -910,6 +912,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [0410-split-array-largest-sum](https://github.com/AkG-1055/leetcode-solutions/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/AkG-1055/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/AkG-1055/leetcode-solutions/tree/master/0724-find-pivot-index) |
+| [0848-shifting-letters](https://github.com/AkG-1055/leetcode-solutions/tree/master/0848-shifting-letters) |
 | [1004-max-consecutive-ones-iii](https://github.com/AkG-1055/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/AkG-1055/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/AkG-1055/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
