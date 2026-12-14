@@ -1,0 +1,12 @@
+class Solution {
+public:
+    string replaceDigits(string s) {
+        for (int i = 1; i < s.length(); i += 2) {
+            char c = s[i - 1];
+            int inc = s[i] - '0';
+
+            s[i] = c + inc;
+        }
+        return s;
+    }
+};
