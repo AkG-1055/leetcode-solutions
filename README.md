@@ -479,6 +479,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [0231-power-of-two](https://github.com/AkG-1055/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/AkG-1055/leetcode-solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/AkG-1055/leetcode-solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/AkG-1055/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/AkG-1055/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/AkG-1055/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/AkG-1055/leetcode-solutions/tree/master/0367-valid-perfect-square) |
@@ -1185,6 +1186,7 @@ My LeetCode solutions synced automatically using LeetHub.
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/AkG-1055/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/AkG-1055/leetcode-solutions/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/AkG-1055/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
 ## Binary Indexed Tree
