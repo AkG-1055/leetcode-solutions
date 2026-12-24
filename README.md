@@ -502,6 +502,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [2235-add-two-integers](https://github.com/AkG-1055/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/AkG-1055/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/AkG-1055/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
+| [2485-find-the-pivot-integer](https://github.com/AkG-1055/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 | [2525-categorize-box-according-to-criteria](https://github.com/AkG-1055/leetcode-solutions/tree/master/2525-categorize-box-according-to-criteria) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/AkG-1055/leetcode-solutions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/AkG-1055/leetcode-solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
@@ -922,6 +923,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [1004-max-consecutive-ones-iii](https://github.com/AkG-1055/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/AkG-1055/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/AkG-1055/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
+| [2485-find-the-pivot-integer](https://github.com/AkG-1055/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 | [3364-minimum-positive-sum-subarray](https://github.com/AkG-1055/leetcode-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/AkG-1055/leetcode-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/AkG-1055/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
