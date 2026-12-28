@@ -151,6 +151,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkG-1055/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/AkG-1055/leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/AkG-1055/leetcode-solutions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/AkG-1055/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3941-password-strength](https://github.com/AkG-1055/leetcode-solutions/tree/master/3941-password-strength) |
 ## Stack
 |  |
@@ -462,6 +463,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [3731-find-missing-elements](https://github.com/AkG-1055/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkG-1055/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/AkG-1055/leetcode-solutions/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
+| [3842-toggle-light-bulbs](https://github.com/AkG-1055/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AkG-1055/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3903-smallest-stable-index-i](https://github.com/AkG-1055/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/AkG-1055/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -644,6 +646,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkG-1055/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AkG-1055/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/AkG-1055/leetcode-solutions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/AkG-1055/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AkG-1055/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Divide and Conquer
 |  |
@@ -741,6 +744,7 @@ My LeetCode solutions synced automatically using LeetHub.
 | [3498-reverse-degree-of-a-string](https://github.com/AkG-1055/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/AkG-1055/leetcode-solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/AkG-1055/leetcode-solutions/tree/master/3614-process-string-with-special-operations-ii) |
+| [3842-toggle-light-bulbs](https://github.com/AkG-1055/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AkG-1055/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/AkG-1055/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Merge Sort
